@@ -1,0 +1,7 @@
+"C:\Program Files (x86)\Intel\oneAPI\setvars.bat"
+
+cd C:\Users\Timur\source\repos\Lab4SYCL
+
+icx-cl /EHsc /std:c++17 /O2 -fsycl Lab4SYCL.cpp /Fe:Lab4SYCL.exe
+
+Lab4SYCL.exe
